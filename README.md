@@ -1,2 +1,1 @@
-# e2e-lock
-E2E test lock — do not delete manually
+dae83060-fa68-4c46-aafd-1dfd63abc13a
